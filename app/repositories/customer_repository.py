@@ -1,6 +1,5 @@
-from sqlalchemy.orm import Session
-
 from models.customers_model import Customer
+from sqlalchemy.orm import Session
 
 
 class CustomerRepository:

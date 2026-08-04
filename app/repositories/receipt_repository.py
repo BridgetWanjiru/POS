@@ -1,6 +1,5 @@
-from sqlalchemy.orm import Session
-
 from models.receipt_model import Receipt
+from sqlalchemy.orm import Session
 
 
 class ReceiptRepository:

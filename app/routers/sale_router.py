@@ -1,9 +1,8 @@
 from database import get_db
 from fastapi import APIRouter, Depends, status
+from schemas.sale_schema import SaleCreate, SaleRead, SaleUpdate
 from services import sale_service
 from sqlalchemy.orm import Session
-
-from schemas.sale_schema import SaleCreate, SaleRead, SaleUpdate
 
 router = APIRouter(prefix="/sales", tags=["Sales"])
 

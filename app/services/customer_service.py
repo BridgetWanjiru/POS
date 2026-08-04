@@ -1,9 +1,7 @@
 from fastapi import HTTPException, status
 from repositories.customer_repository import customer_repository
-from sqlalchemy.orm import Session
-
-from repositories import product_repository
 from schemas.customer_schema import CustomerCreate, CustomerUpdate
+from sqlalchemy.orm import Session
 
 
 def get_customer(db: Session, id: int):

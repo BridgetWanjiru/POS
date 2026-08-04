@@ -2,10 +2,9 @@
 
 from database import get_db
 from fastapi import APIRouter, Depends, status
+from schemas.category_schema import CategoryCreate, CategoryRead, CategoryUpdate
 from services import category_service
 from sqlalchemy.orm import Session
-
-from schemas.category_schema import CategoryCreate, CategoryRead, CategoryUpdate
 
 router = APIRouter(prefix="/categories", tags=["Categories"])
 

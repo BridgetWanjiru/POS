@@ -1,8 +1,7 @@
 from fastapi import HTTPException, status
 from repositories.supplier_repository import supplier_repository
-from sqlalchemy.orm import Session
-
 from schemas.supplier_schema import SupplierCreate, SupplierUpdate
+from sqlalchemy.orm import Session
 
 
 def get_supplier(db: Session, supplier_id: int):

@@ -1,6 +1,5 @@
-from sqlalchemy.orm import Session
-
 from models.sale_item_model import SaleItem
+from sqlalchemy.orm import Session
 
 
 class SaleItemRepository:

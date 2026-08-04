@@ -1,9 +1,7 @@
 from fastapi import HTTPException, status
 from repositories.receipt_repository import receipt_repository
-from sqlalchemy.orm import Session
-
-from repositories import product_repository
 from schemas.receipt_schema import ReceiptCreate, ReceiptUpdate
+from sqlalchemy.orm import Session
 
 
 def get_receipt(db: Session, receipt_id: int):

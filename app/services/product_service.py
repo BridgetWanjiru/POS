@@ -1,9 +1,8 @@
 
 from fastapi import HTTPException, status
 from repositories.product_repository import product_repository
-from sqlalchemy.orm import Session
-
 from schemas.product_schema import ProductCreate, ProductUpdate
+from sqlalchemy.orm import Session
 
 
 def get_product(db: Session, id: int):

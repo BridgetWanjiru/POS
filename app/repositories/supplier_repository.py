@@ -1,6 +1,5 @@
-from sqlalchemy.orm import Session
-
 from models.supplier_model import Supplier
+from sqlalchemy.orm import Session
 
 
 class SupplierRepository:

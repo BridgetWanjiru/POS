@@ -1,9 +1,8 @@
 from database import get_db
 from fastapi import APIRouter, Depends, status
+from schemas.customer_schema import CustomerCreate, CustomerRead, CustomerUpdate
 from services import customer_service
 from sqlalchemy.orm import Session
-
-from schemas.customer_schema import CustomerCreate, CustomerRead, CustomerUpdate
 
 router = APIRouter(prefix="/customers", tags=["Customers"])
 

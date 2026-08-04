@@ -1,8 +1,7 @@
 from fastapi import HTTPException, status
 from repositories.categories_repository import category_repository
-from sqlalchemy.orm import Session
-
 from schemas.category_schema import CategoryCreate, CategoryUpdate
+from sqlalchemy.orm import Session
 
 
 def get_category(db: Session, category_id: int):

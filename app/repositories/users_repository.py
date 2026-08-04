@@ -1,6 +1,5 @@
-from sqlalchemy.orm import Session
-
 from models.users_model import User
+from sqlalchemy.orm import Session
 
 
 class UserRepository:

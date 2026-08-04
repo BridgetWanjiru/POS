@@ -1,9 +1,8 @@
 from database import get_db
 from fastapi import APIRouter, Depends, status
+from schemas.receipt_schema import ReceiptCreate, ReceiptRead, ReceiptUpdate
 from services import receipt_service
 from sqlalchemy.orm import Session
-
-from schemas.receipt_schema import ReceiptCreate, ReceiptRead, ReceiptUpdate
 
 router = APIRouter(prefix="/receipts", tags=["Receipts"])
 

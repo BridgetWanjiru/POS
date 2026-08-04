@@ -1,9 +1,8 @@
 from database import get_db
 from fastapi import APIRouter, Depends, status
+from schemas.users_schema import UserCreate, UserRead, UserUpdate
 from services import users_service
 from sqlalchemy.orm import Session
-
-from schemas.users_schema import UserCreate, UserRead, UserUpdate
 
 router = APIRouter(prefix="/users", tags=["Users"])
 

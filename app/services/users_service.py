@@ -1,8 +1,7 @@
 from fastapi import HTTPException, status
-from sqlalchemy.orm import Session
-
 from repositories.users_repository import user_repository
 from schemas.users_schema import UserCreate, UserUpdate
+from sqlalchemy.orm import Session
 
 
 def get_user(db: Session, user_id: int):

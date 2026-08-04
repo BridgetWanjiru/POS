@@ -3,8 +3,6 @@ from repositories.payment_repository import payment_repository
 from schemas.payment_schema import PaymentCreate, PaymentUpdate
 from sqlalchemy.orm import Session
 
-from repositories import product_repository
-
 
 def get_payment(db: Session, payment_id: int):
     payment = payment_repository.get(db, payment_id)

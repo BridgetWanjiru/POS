@@ -8,6 +8,7 @@ from sqlalchemy import (
 )
 from sqlalchemy.orm import relationship
 
+
 class User(Base):
     __tablename__ = "users"
 

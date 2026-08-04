@@ -1,9 +1,8 @@
 from database import get_db
 from fastapi import APIRouter, Depends, status
+from schemas.product_schema import ProductCreate, ProductRead, ProductUpdate
 from services import product_service
 from sqlalchemy.orm import Session
-
-from schemas.product_schema import ProductCreate, ProductRead, ProductUpdate
 
 router = APIRouter(prefix="/products", tags=["Products"])
 
